@@ -20,6 +20,22 @@ This document records accepted creative directions and distinguishes them from e
 | D-012 | The library's intelligence should be distributed, while its true nature remains unknown. |
 | D-013 | Historical evidence, scholarly interpretation, mythology, and fiction must remain distinguishable. |
 | D-014 | The visual atmosphere should be beautiful, mysterious, tranquil, and slightly unsettling rather than conventionally horrific. |
+### D-015 — Visitor Identity
+
+**Status:** Accepted
+
+**Decision:** Visitors entering the Library are referred to as
+**Seekers**.
+
+**Rationale:** The identity reflects the curiosity-first nature
+of the experience. Seekers explore through questions,
+investigation, discoveries, and connections rather than following
+a predetermined learning path.
+
+**Constraints:**
+- No fixed visitor role, rank, or class.
+- No predetermined exploration journey.
+- Identity is defined by curiosity and discovery.
 
 ## Exploratory Concepts
 
